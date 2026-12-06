@@ -1,0 +1,13 @@
+/* Keep the fallback visible from the first paint, including before hydration. */
+.no-signal{position:absolute;inset:0}
+@media(min-width:851px){
+  .control-console{padding-top:16px;padding-bottom:12px}
+  .console-intro{margin:6px 0 11px}
+  .current-channel{min-height:76px;padding:10px 14px}
+  .channel-nav{margin:9px 0 11px}
+  .channel-nav button{height:35px}
+  .group-title{margin:10px 0 4px}
+  .rule{min-height:32px;padding:4px 7px}
+  .console-actions{margin-top:8px;padding-top:8px}
+  .view-strip{min-height:55px}
+}
