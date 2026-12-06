@@ -1,6 +1,6 @@
 # AXIOM
 
-An interdimensional television for exploring alternative mathematical and physical rules. All media is prerecorded and served as static files. Missing images display an explicit signal placeholder.
+An interdimensional television for exploring alternative mathematical and physical rules. All 42 images, including Earth references, are AI-generated illustrations served as static files. They are not documentary photographs or exact scientific simulations.
 
 ## Development
 
@@ -11,7 +11,9 @@ npm run dev
 
 ## Add media
 
-Place original photographs in `public/media/originals/` named `coffee.jpg`, `commute.jpg`, `sport.jpg`, `city.jpg`, and `people.jpg`. Put matching alternate images in each universe folder: `featherworld`, `squareworld`, `diamondworld`, `lagworld`, `ghostworld`, and `bubbleworld`. The same five scene names apply to every folder. Images should be 16:9, ideally at least 1600 × 900 pixels. You can add them incrementally; missing files show “SIGNAL UNAVAILABLE.”
+The five core scenes (`coffee`, `commute`, `sport`, `city`, `people`) exist in all seven universe folders. `nature` exists in Earth, Squareworld, Diamondworld and Bubbleworld. `automotive` exists in Earth, Squareworld and Bubbleworld. The app only offers scenes available for the selected universe. Portrait media is shown uncropped against the dark TV screen.
+
+To replace media, use the same scene filenames in `public/media/originals/`, `featherworld/`, `squareworld/`, `diamondworld/`, `lagworld/`, `ghostworld/`, or `bubbleworld/`. Update `additionalSceneAvailability` in `src/universes.ts` if availability changes. The Squareworld leaf uses raised square facets; the Diamondworld leaf uses recessed diamond-like facets. These are artistic interpretations of their respective metrics.
 
 For a prerecorded video, place `scene.mp4` beside its `scene.jpg` and add `"universe/scene"` to `videoAssets` in `src/universes.ts`, for example `"featherworld/coffee"`. The image is the fallback if video playback fails. There is no live generation or external API.
 
