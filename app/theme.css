@@ -1,0 +1,54 @@
+/* Experimental illustrated living-room skin. The receiver and all app behavior stay intact. */
+.theme-cartoon{--ink:#253633;--muted:#5f746a;--line:#314a42;position:relative;background:#f6e5ad;color:#263633;isolation:isolate;padding-top:10px}
+.theme-cartoon:before{content:"";position:absolute;inset:0 0 auto;height:78%;z-index:-2;background:radial-gradient(circle at 73% 17%,#fff4c9 0 5%,transparent 29%),linear-gradient(#f8e8b7,#f1d89c);pointer-events:none}
+.room-art{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.room-baseboard{position:absolute;top:74%;height:16px;left:0;right:0;background:#d3b984;border-top:4px solid #4b4c3d;border-bottom:3px solid #7c7e61}
+.room-floor{position:absolute;top:calc(74% + 16px);bottom:0;left:0;right:0;background:repeating-linear-gradient(90deg,#bd9f75 0 190px,#92795d 191px 193px,#c5a67a 195px 390px);opacity:.55}
+.room-portal{position:absolute;top:80px;right:26%;width:180px;height:245px;border-radius:50%;border:8px solid #244a3a;box-shadow:0 0 0 5px #6bc184,0 0 0 10px #275844,0 0 25px 18px #88d37888,inset 0 0 22px 12px #89e5a4;background:radial-gradient(ellipse at 52% 49%,#ccf7ab 0 3%,#69c783 7%,#204b3d 13%,#a4e895 18%,#315c45 25%,#72c677 32%,#195246 38%,#b3e994 45%,#2a684d 54%,#8ad583 64%,#22604c 75%);transform:rotate(-14deg);animation:portal-breathe 5s ease-in-out infinite;opacity:.9}
+.room-portal:before{content:"";position:absolute;inset:13px;border:2px dashed #b7f5a0;border-radius:50%;animation:portal-turn 16s linear infinite}
+.room-portal span{position:absolute;background:#a6f59c;border:2px solid #315d48;border-radius:50%;width:9px;height:15px;box-shadow:0 0 9px #a6f59c}
+.room-portal span:nth-child(1){left:-20px;top:25%}.room-portal span:nth-child(2){right:-24px;top:56%}.room-portal span:nth-child(3){left:20%;bottom:-17px}
+@keyframes portal-turn{to{transform:rotate(360deg)}}@keyframes portal-breathe{50%{filter:hue-rotate(12deg) brightness(1.13);transform:rotate(-10deg) scale(1.035)}}
+.wall-print{position:absolute;filter:drop-shadow(5px 7px 0 #4b574740)}.wall-print-one{right:3.5%;top:113px;width:105px}.wall-print-two{left:1.8%;top:181px;width:91px}
+.theme-cartoon .topbar,.theme-cartoon .experience,.theme-cartoon .bottom-panel,.theme-cartoon .diagnostics,.theme-cartoon .footer{position:relative;z-index:2}
+.theme-cartoon .topbar{background:#f7ecc9df;border:3px solid #293d39;border-radius:16px;box-shadow:5px 6px 0 #293d39;padding:6px 14px;height:59px;align-items:center;max-width:1600px;margin-bottom:9px}
+.theme-cartoon .brand-symbol{border-color:#2a4a3d;background:#a4e3b2}.theme-cartoon .brand-symbol:before,.theme-cartoon .brand-symbol:after{border-color:#2a4a3d}.theme-cartoon .brand-symbol span{background:#2a4a3d}
+.theme-cartoon .wordmark{font-weight:900;color:#24443b;text-shadow:2px 2px 0 #9bcabb}.theme-cartoon .brand-sub{color:#526556;font-weight:bold}.theme-cartoon .status{color:#31584b;font-weight:bold}.theme-cartoon .status-freq{color:#617b67}.theme-cartoon .top-button{color:#263b36;background:#b6dcbf;border:2px solid #2b453c;box-shadow:3px 3px 0 #2a433b;border-radius:8px;font-weight:bold}.theme-cartoon .top-button:hover{background:#a3e8b3;color:#1e4531}
+.theme-cartoon .experience{grid-template-columns:minmax(0,1.62fr) minmax(340px,.78fr);gap:clamp(18px,2.3vw,34px);margin-top:6px}
+.theme-cartoon .main-column{position:relative}
+.theme-cartoon .tv-unit{background:linear-gradient(150deg,#d0e4d5,#b6d4ce 50%,#9fbbb4);border:4px solid #283a37;border-radius:31px 31px 20px 20px;box-shadow:inset 4px 5px #ecf7dc,inset -7px -7px #6f938b,7px 8px 0 #263b36,14px 18px 0 #263b3630;padding:11px 12px 0}
+.theme-cartoon .tv-top{color:#355047;text-shadow:none;font-weight:900;font-size:9px}
+.theme-cartoon .top-grill{background:repeating-linear-gradient(90deg,#4a7266 0 2px,transparent 2px 6px)}
+.theme-cartoon .tv-bezel{background:#283a39;border:4px solid #1d302c;border-radius:31px;box-shadow:inset 0 0 0 4px #4a6e66,0 0 0 3px #708e84;padding:12px}
+.theme-cartoon .screen{border:3px solid #0b1e1a;box-shadow:inset 0 0 38px #000,0 0 0 2px #86b49a}
+.theme-cartoon .no-signal{background:radial-gradient(ellipse at center,#254c45,#122b27 55%,#0a1b19 100%)}
+.theme-cartoon .orbit{border-style:dashed;opacity:.27}
+.theme-cartoon .signal-core{color:#bcf3a5}
+.theme-cartoon .tv-lower{color:#2a4841}
+.theme-cartoon .speaker-grill{background:repeating-linear-gradient(90deg,#4c776c 0 3px,transparent 3px 8px)}
+.theme-cartoon .tv-mark{text-shadow:1px 1px #f9f3d7}
+.viewer-art{position:absolute;bottom:38px;left:-25px;width:calc(100% + 50px);height:164px;z-index:4;pointer-events:none;filter:drop-shadow(3px 4px 0 #243a3233)}
+.theme-cartoon .view-strip{position:relative;z-index:5;margin-top:8px;padding:8px 12px;background:#f2dfb0;border:3px solid #2c4038;border-radius:13px;box-shadow:5px 5px 0 #2b413b;color:#25433a;min-height:57px}
+.theme-cartoon .strip-title,.theme-cartoon .view-hint{color:#34584a;font-weight:bold}.theme-cartoon .segmented{background:#6f8d7d;border:2px solid #263f37;border-radius:6px}.theme-cartoon .segmented button{color:#f2f0d7}.theme-cartoon .segmented button.selected{background:#bdf1ac;color:#244335;box-shadow:inset 0 -3px #79a983;border-radius:3px}
+.theme-cartoon .control-console{background:linear-gradient(135deg,#d1d5bc,#afbfae 45%,#a0b3a3);border:4px solid #2b4038;border-radius:22px 22px 14px 14px;box-shadow:inset 4px 4px #eff2d4,inset -5px -5px #779181,7px 8px 0 #263b36;padding:18px 18px 14px;color:#253b36}
+.theme-cartoon .control-console:before{inset:8px;border:2px solid #44675b55;border-radius:13px}
+.theme-cartoon .control-console:after{content:"";position:absolute;top:-17px;left:50%;width:8px;height:16px;border:2px solid #273f35;border-bottom:0;background:#7dbca0;transform:translateX(-50%) rotate(15deg);box-shadow:17px -4px 0 -2px #4a7b69}
+.theme-cartoon .console-heading h1{font-size:27px;font-weight:900;color:#254239;letter-spacing:-.045em;text-shadow:2px 2px 0 #f2eac4}
+.theme-cartoon .eyebrow{color:#316450;font-weight:900}.theme-cartoon .console-led{color:#366047;font-weight:bold}.theme-cartoon .console-led i{background:#6ce082;box-shadow:0 0 0 3px #204331,0 0 9px #36a35c}
+.theme-cartoon .console-intro{color:#3c5949;font-weight:600}
+.theme-cartoon .current-channel{background:linear-gradient(140deg,#243d34,#31594a);border:3px solid #294238;border-radius:9px;box-shadow:inset 0 0 0 2px #79ab84,3px 4px 0 #698b75;color:#bdefa4}
+.theme-cartoon .current-channel .eyebrow{color:#a9eca5}.theme-cartoon .frequency-waves{font-size:37px;transform:rotate(-14deg)}
+.theme-cartoon .channel-nav{gap:8px}.theme-cartoon .channel-nav button{background:#d7e8cc;color:#294a3d;border:3px solid #294438;border-bottom:5px solid #294438;border-radius:12px;box-shadow:inset 2px 2px #fff8e3}.theme-cartoon .channel-nav button:hover{background:#b5eca9}.theme-cartoon .channel-nav>div{color:#466655}.theme-cartoon .channel-nav strong{color:#275946;text-shadow:1px 1px #e2f2c6}
+.theme-cartoon .group-title{color:#2d5547}.theme-cartoon .group-title i{background:#4b725e;height:2px}
+.theme-cartoon .rule{color:#2b4139;border-radius:7px}.theme-cartoon .rule:hover{background:#e1efc8}.theme-cartoon .rule.active{background:#c3efb4;border:2px solid #2f644b;box-shadow:inset 4px 0 #5cad75,2px 2px 0 #4c7158}.theme-cartoon .rule-led{border:2px solid #416953;background:#e8ead3}.theme-cartoon .rule.active .rule-led{background:#46c963;box-shadow:0 0 0 2px #b4e59e}.theme-cartoon .rule small,.theme-cartoon .rule em{color:#4a6956}.theme-cartoon .rule strong{font-weight:800}
+.theme-cartoon .console-actions{border-top:2px dashed #64836a}.theme-cartoon .console-actions button{background:#f0e8c5;color:#2b4a3e;border:2px solid #315042;border-radius:7px;box-shadow:2px 2px 0 #557461;font-weight:bold}
+.theme-cartoon .bottom-panel{margin-top:12px;gap:16px}
+.theme-cartoon .scene-panel{border:3px solid #2d443b;border-radius:12px;padding:9px 12px;background:#f3dfb0;box-shadow:5px 5px 0 #2e433c;min-height:62px}
+.theme-cartoon .scene-label{color:#294b3d;font-weight:900}.theme-cartoon .scene-label small{color:#68856d}.theme-cartoon .scene-list button{background:#d2e8c9;color:#264d3c;border:2px solid #416454;border-radius:7px;font-weight:bold}.theme-cartoon .scene-list button span{color:#6b9271}.theme-cartoon .scene-list button.selected{background:#a6e78e;color:#1f4532;border-color:#2c6540;box-shadow:inset 0 -3px #6aa970}
+.theme-cartoon .science-toggle{background:#d9c8eb;color:#3a3256;border:3px solid #423f51;border-radius:11px;box-shadow:4px 5px 0 #3a3848;font-weight:bold;min-height:51px}.theme-cartoon .science-toggle:hover{background:#c7b1e5}
+.theme-cartoon .diagnostics{border:4px solid #30463e;border-radius:15px;background:#e6f2d8;color:#253c30;box-shadow:6px 7px 0 #31443b;overflow:hidden}
+.theme-cartoon .diag-head{background:#385b49;color:#c7f2b4;border-bottom:3px solid #294436}.theme-cartoon .diag-copy h2{color:#264737}.theme-cartoon .diag-copy p,.theme-cartoon .fact-note p,.theme-cartoon .data-lines strong{color:#395947}.theme-cartoon .data-lines div,.theme-cartoon .fact-note{border-color:#80a388}.theme-cartoon .data-lines span{color:#527958}.theme-cartoon .diag-side{border-color:#80a388}.theme-cartoon .metric-svg{color:#48865f}
+.theme-cartoon .footer{color:#365744;font-weight:bold;text-shadow:1px 1px #f8ecc8;margin-top:16px}
+@media(max-width:850px){.theme-cartoon .topbar{margin-bottom:17px}.theme-cartoon .experience{display:block}.theme-cartoon .control-console{margin-top:20px}.theme-cartoon .room-portal{right:-45px;top:75px;width:140px;height:175px}.theme-cartoon .wall-print{display:none}.viewer-art{bottom:47px;height:120px}.theme-cartoon .bottom-panel{margin-top:22px}}
+@media(max-width:560px){.theme-cartoon .topbar{height:57px;padding:5px 9px}.theme-cartoon .tv-unit{padding:6px 7px 0;border-width:3px;border-radius:19px}.theme-cartoon .tv-top{font-size:6px}.theme-cartoon .tv-bezel{padding:6px;border-width:3px}.viewer-art{height:76px;bottom:57px;left:-8px;width:calc(100% + 16px)}.theme-cartoon .view-strip{display:block;padding:8px}.theme-cartoon .strip-title{display:block;margin-bottom:6px}.theme-cartoon .control-console{padding:16px 13px}.theme-cartoon .control-console .rule-group{width:100%}.theme-cartoon .scene-panel{display:block;padding:9px}.theme-cartoon .scene-label{margin-bottom:8px}.theme-cartoon .science-toggle{width:100%}.theme-cartoon .room-portal{top:160px;right:-75px;opacity:.55}}
+@media(prefers-reduced-motion:reduce){.room-portal,.room-portal:before{animation:none}}
